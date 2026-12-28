@@ -1,37 +1,46 @@
-# GX3 Integrity Community
+# GX3 Integrity
 
-An APK-free Android module maintained by **GX3 MAJOR · GX3 TEAM**.
+**GX3 MAJOR | GX3 TEAM**
 
-## Install
+![Android 10–17](https://img.shields.io/badge/Android-10%E2%80%9317%20(64--bit)-3DDC84?logo=android&logoColor=white)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+[![Telegram: GreatGamingGurus](https://img.shields.io/badge/Telegram-GreatGamingGurus-26A5E4?logo=telegram&logoColor=white)](https://t.me/GreatGamingGurus)
 
-1. Download the module ZIP from [Releases](https://github.com/GX3-MAJOR/GX3-Integrity-Public/releases).
-2. Install it in your root manager and reboot.
-3. Open Modules and tap **Action** on GX3 Integrity Community. Keep internet connected until setup finishes.
+An APK-free Play Integrity module for **Android 10–17 (64-bit)**, supporting **Magisk**, **KernelSU**, and **APatch** with **Zygisk** enabled.
 
-No separate GX3 app, activation key or additional integrity module is needed. The setup files are included in the ZIP. Action checks their current validity before applying them.
+## Overview
 
-## Requirements
+GX3 Integrity provides a self-contained, APK-free Android root module maintained by **GX3 MAJOR | GX3 TEAM**. No separate companion app or activation key is required.
 
-- Android 12–17 on a 64-bit system.
-- A compatible root manager and enabled Zygisk implementation.
-- Remove other integrity modules and reboot before switching to this edition.
+## Features
 
-This community edition is independent of the private GX3 service. Install one edition at a time.
+- **Play Integrity Checks:** Supports Basic, Device, and Strong integrity checks on compatible 64-bit Android 10–17 devices.
+- **Automatic Conflict Handling:** Automatically checks for conflicting integrity modules during installation to keep setups clean.
+- **Signed Release Data:** Official release packages and included setup metadata are signed for authenticity.
+- **No Separate Companion App or Key Required:** Everything needed to run is bundled inside the module package.
+- **Broad Root Manager Compatibility:** Designed for **Magisk**, **KernelSU**, and **APatch** with an enabled **Zygisk** implementation.
 
-## Updates and support
+## Installation
 
-Updates are published as new release ZIPs. Install the newer ZIP, reboot and run Action again. Included setup data can expire or be revoked; a successful setup is not a promise of permanent integrity verdicts.
+1. **Flash ZIP:** Download the latest module ZIP from [Releases](https://github.com/GX3-MAJOR/GX3-Integrity-Public/releases) and flash it in your root manager (**Magisk**, **KernelSU**, or **APatch**).
+2. **Keep Zygisk Enabled & Reboot:** Ensure **Zygisk** is enabled and reboot your device.
+3. **Connect & Run Action:** Connect to the internet and tap **Action** on **GX3 Integrity** in your root manager's Modules tab if needed to complete or refresh setup.
 
-Use an independent checker for Basic, Device and Strong results. If setup stops, check your connection and look at the Action message before opening an [issue](https://github.com/GX3-MAJOR/GX3-Integrity-Public/issues). Include the module version, phone model, Android version, root manager and the exact error. Do not post access keys, XML files or personal information.
+> [!NOTE]
+> Remove any other Play Integrity modules and reboot before installing GX3 Integrity. Use an independent Play Integrity checker app to verify verdicts.
 
-[Telegram](https://t.me/GreatGamingGurus) · [Test notes](TESTING.md) · [Changelog](CHANGELOG.md)
+## Support & Custom Development
 
-## Source and credits
+For bug reports, inquiries, or custom Android and root module development:
 
-Matching source and build inputs accompany each release. Component notices are included in the module and source archive. GX3 maintains the packaging, Action workflow and compatibility integration; upstream components retain their original authorship and licenses.
+- **Telegram:** [@GreatGamingGurus](https://t.me/GreatGamingGurus)
+- **Bug Reports:** Open an issue in [Issues](https://github.com/GX3-MAJOR/GX3-Integrity-Public/issues) using the bug report template (include your device model, Android version, root manager, Zygisk implementation, and exact logs/errors; never share personal data or key files).
+- **Additional Docs:** [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
+
+## Credits
+
+Component notices and licenses are preserved in the repository and module archives:
 
 - [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS)
 - [PlayIntegrityFix](https://github.com/KOWX712/PlayIntegrityFix)
 - [local_cxa_atexit_finalize_impl](https://github.com/5ec1cff/local_cxa_atexit_finalize_impl)
-
-The package and setup metadata are signed to identify official builds. Encryption of included setup data does not prevent a recipient with root from recovering it. Owner signing keys are not included.
