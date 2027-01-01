@@ -1,46 +1,24 @@
-# GX3 Integrity
+# GX3 Integrity (`v2.0.0`)
 
-**GX3 MAJOR | GX3 TEAM**
+![Android 10-17](https://img.shields.io/badge/Android-10--17-00E5A3?style=flat-square)
+![Magisk | KSU | APatch](https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-0EA5E9?style=flat-square)
 
-![Android 10–17](https://img.shields.io/badge/Android-10%E2%80%9317%20(64--bit)-3DDC84?logo=android&logoColor=white)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
-[![Telegram: GreatGamingGurus](https://img.shields.io/badge/Telegram-GreatGamingGurus-26A5E4?logo=telegram&logoColor=white)](https://t.me/GreatGamingGurus)
+Flagship Play Integrity & hardware attestation suite with sealed profile vault, automatic health rotation, instant cockpit WebUI, and live multi-mode switching.
 
-An APK-free Play Integrity module for **Android 10–17 (64-bit)**, supporting **Magisk**, **KernelSU**, and **APatch** with **Zygisk** enabled.
-
-## Overview
-
-GX3 Integrity provides a self-contained, APK-free Android root module maintained by **GX3 MAJOR | GX3 TEAM**. No separate companion app or activation key is required.
-
-## Features
-
-- **Play Integrity Checks:** Supports Basic, Device, and Strong integrity checks on compatible 64-bit Android 10–17 devices.
-- **Automatic Conflict Handling:** Automatically checks for conflicting integrity modules during installation to keep setups clean.
-- **Signed Release Data:** Official release packages and included setup metadata are signed for authenticity.
-- **No Separate Companion App or Key Required:** Everything needed to run is bundled inside the module package.
-- **Broad Root Manager Compatibility:** Designed for **Magisk**, **KernelSU**, and **APatch** with an enabled **Zygisk** implementation.
+## Highlights
+- **Android 10–17 (API 29–37)** support (`arm64` & `x64`)
+- **Zero-lag Cockpit WebUI** (no native popups, instant native controls)
+- **Built-in Sealed Profile Vault** with automatic revocation health checks & rotation
+- **Multi-Mode Protection** (`GX3 Core Mode`, `GX3 Stealth Pro`, `GX3 Classic Mode`)
+- **Automatic Identity Refresh** & optional Custom Profile Override
+- **Built-in Conflict Scanner & Trace Cleanup**
 
 ## Installation
+1. Download `GX3-Integrity-v2.0.0.zip` from [Releases](https://github.com/GX3-MAJOR/GX3-Integrity-Public/releases/latest).
+2. Flash via **Magisk** (Official / Canary / Alpha / Kitsune Mask), **KernelSU / KernelSU Next**, **SukiSU / SukiSU Ultra / Nova**, **ReSukiSU (BakaSU)**, **KowSU**, **RKSU**, **MKSU**, **APatch**, or **FolkPatch** (with one active Zygisk provider enabled: **ZygiskNext / ReZygisk / NeoZygisk / MeowZygisk / FolkZygisk / Magisk Zygisk**).
+3. Reboot your device.
+4. Open WebUI (KernelSU/APatch/MMRL) or run Action if needed.
 
-1. **Flash ZIP:** Download the latest module ZIP from [Releases](https://github.com/GX3-MAJOR/GX3-Integrity-Public/releases) and flash it in your root manager (**Magisk**, **KernelSU**, or **APatch**).
-2. **Keep Zygisk Enabled & Reboot:** Ensure **Zygisk** is enabled and reboot your device.
-3. **Connect & Run Action:** Connect to the internet and tap **Action** on **GX3 Integrity** in your root manager's Modules tab if needed to complete or refresh setup.
-
-> [!NOTE]
-> Remove any other Play Integrity modules and reboot before installing GX3 Integrity. Use an independent Play Integrity checker app to verify verdicts.
-
-## Support & Custom Development
-
-For bug reports, inquiries, or custom Android and root module development:
-
-- **Telegram:** [@GreatGamingGurus](https://t.me/GreatGamingGurus)
-- **Bug Reports:** Open an issue in [Issues](https://github.com/GX3-MAJOR/GX3-Integrity-Public/issues) using the bug report template (include your device model, Android version, root manager, Zygisk implementation, and exact logs/errors; never share personal data or key files).
-- **Additional Docs:** [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
-
-## Credits
-
-Component notices and licenses are preserved in the repository and module archives:
-
-- [Tricky Store OSS](https://github.com/beakthoven/TrickyStoreOSS)
-- [PlayIntegrityFix](https://github.com/KOWX712/PlayIntegrityFix)
-- [local_cxa_atexit_finalize_impl](https://github.com/5ec1cff/local_cxa_atexit_finalize_impl)
+## Support
+- **Community & Updates:** https://t.me/GreatGamingGurus
+- **Private / Custom Work:** https://t.me/GX3_MAJOR
